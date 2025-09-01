@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: hsl(210 30% 10%);
+  --accent: hsl(180 60% 45%);
+  --primary: hsl(210 40% 20%);
+  --surface: hsl(210 30% 15%);
+  --text-primary: hsl(0 0% 95%);
+  --text-secondary: hsl(0 0% 70%);
+}
+
+body {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  background-color: var(--bg);
+  color: var(--text-primary);
+  margin: 0;
+  padding: 0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.transition-base {
+  transition: all 200ms ease-out;
+}
+
+.transition-fast {
+  transition: all 100ms ease-out;
+}
